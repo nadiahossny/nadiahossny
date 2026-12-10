@@ -1,84 +1,93 @@
-<!-- Dynamic Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=89CFF0&height=250&section=header&text=Nadia%20Hossny&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header" />
-  
-  <br/>
-  
-  <a href="https://nadiahossny.vercel.app">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=89CFF0&center=true&vCenter=true&width=600&lines=Product+Designer;Frontend+Engineer;Flutter+Developer;Bridging+Design+%26+Code" alt="Typing SVG" />
-  </a>
-</div>
 
-<!-- Professional Social Links -->
-<div align="center">
-  <a href="https://nadiahossny.vercel.app"><img src="https://img.shields.io/badge/-Portfolio-FFFFFF?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/nadiahossny/"><img src="https://img.shields.io/badge/-LinkedIn-FFFFFF?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0nMjU2JyBoZWlnaHQ9JzI1NicgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSd4TWlkWU1pZCcgdmlld0JveD0nMCAwIDI1NiAyNTYnPjxwYXRoIGQ9J00yMTguMTIzIDIxOC4xMjdoLTM3LjkzMXYtNTkuNDAzYzAtMTQuMTY1LS4yNTMtMzIuNC0xOS43MjgtMzIuNC0xOS43NTYgMC0yMi43NzkgMTUuNDM0LTIyLjc3OSAzMS4zNjl2NjAuNDNoLTM3LjkzVjk1Ljk2N2gzNi40MTN2MTYuNjk0aC41MWEzOS45MDcgMzkuOTA3IDAgMCAxIDM1LjkyOC0xOS43MzNjMzguNDQ1IDAgNDUuNTMzIDI1LjI4OCA0NS41MzMgNTguMTg2bC0uMDE2IDY3LjAxM1pNNTYuOTU1IDc5LjI3Yy0xMi4xNTcuMDAyLTIyLjAxNC05Ljg1Mi0yMi4wMTYtMjIuMDA5LS4wMDItMTIuMTU3IDkuODUxLTIyLjAxNCAyMi4wMDgtMjIuMDE2IDEyLjE1Ny0uMDAzIDIyLjAxNCA5Ljg1MSAyMi4wMTYgMjIuMDA4QTIyLjAxMyAyMi4wMTMgMCAwIDEgNTYuOTU1IDc5LjI3bTE4Ljk2NiAxMzguODU4SDM3Ljk1Vjk1Ljk2N2gzNy45N3YxMjIuMTZaTTIzNy4wMzMuMDE4SDE4Ljg5QzguNTgtLjA5OC4xMjUgOC4xNjEtLjAwMSAxOC40NzF2MjE5LjA1M2MuMTIyIDEwLjMxNSA4LjU3NiAxOC41ODIgMTguODkgMTguNDc0aDIxOC4xNDRjMTAuMzM2LjEyOCAxOC44MjMtOC4xMzkgMTguOTY2LTE4LjQ3NFYxOC40NTRjLS4xNDctMTAuMzMtOC42MzUtMTguNTg4LTE4Ljk2Ni0xOC40NTMnIGZpbGw9JyMwMDAwMDAnLz48L3N2Zz4=" alt="LinkedIn"/></a>
-  <a href="https://www.behance.net/nadiahossny"><img src="https://img.shields.io/badge/-Behance-FFFFFF?style=flat-square&logo=behance&logoColor=black" alt="Behance"/></a>
-  <a href="mailto:nadiahossny.design@gmail.com"><img src="https://img.shields.io/badge/-Email-FFFFFF?style=flat-square&logo=gmail&logoColor=black" alt="Email"/></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=89CFF0&height=220&section=header&text=Nadia%20Hossny&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=I%20design%20it%2C%20draw%20it%2C%20and%20build%20it&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Nadia Hossny, I design it, draw it, and build it" />
+
+<a href="https://nadiahossny.vercel.app">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1200&color=5B9BD5&center=true&vCenter=true&width=620&lines=Product+Designer;Illustration+%26+Visual+Storytelling;Flutter+%26+React+Builder;Arabic+%2F+English+interfaces" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<a href="https://nadiahossny.vercel.app"><img src="https://img.shields.io/badge/Portfolio-89CFF0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.behance.net/nadiahossny"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+<a href="https://www.linkedin.com/in/nadiahossny/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:nadiahossny.design@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<h2>👋 Hi, I'm Nadia</h2>
+
+<p>Product Designer with a Computer Science &amp; AI degree, bridging UX research, interface design, and frontend engineering in React and Flutter. I turn complex workflows into calm, intuitive products.</p>
+
+<p>
+🎓 B.Sc. Computer Science &amp; AI, Pharos University in Alexandria (2026)<br/>
+📍 Alexandria, Egypt · open to remote and hybrid roles<br/>
+🎨 Illustration, branding and case studies on <a href="https://www.behance.net/nadiahossny">Behance</a>
+</p>
+
 </div>
 
 <br/>
 
-### ☁️ About Me
+<h2 align="center">✨ Things I've made</h2>
 
-Product Designer who builds what I design: Figma to React, Next.js and Flutter. I audit UI drift, build token systems, and ship bilingual (Arabic/English) products.
-
-- 🎓 Completed B.Sc. in Computer Science & Artificial Intelligence (Class of 2026).
-- 🔭 Currently building robust, accessible, and user-centric digital experiences.
-- 💡 Passionate about creating educational tools, aesthetic digital products, and seamless design-to-development handoffs.
-- 🎨 Visual work: illustration, branding and case studies on [Behance](https://www.behance.net/nadiahossny).
-
----
-
-### 🚀 Engineered Projects
-
-<table bordercolor="#30363D" style="border-collapse: collapse; width: 100%;">
-  <tr>
-    <td width="50%" valign="top" style="padding: 15px;">
-      <h3><a href="https://github.com/nadiahossny/apms-project">💊 PharmaSys</a></h3>
-      <p>An Automated Pharmacy Management System with a robotic dispensing arm via serial hardware communication. Designed the dual-app experience in Figma and built its Flutter interfaces.</p>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-    </td>
-    <td width="50%" valign="top" style="padding: 15px;">
-      <h3><a href="https://github.com/nadiahossny/byto-academy">📚 Byto Academy</a></h3>
-      <p>Developed full-scale e-learning and web-based productivity platforms. Designed interactive study companions focused on utility and user experience.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" style="padding: 15px;">
-      <h3><a href="https://github.com/nadiahossny/AuraLeaf">🍃 Aura Leaf</a></h3>
-      <p>An interactive, aesthetic web application utilizing the Web Audio API to create immersive auditory experiences, styled precisely with custom architectures.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-    </td>
-    <td width="50%" valign="top" style="padding: 15px;">
-      <h3>⚡ IEEE PUA SB</h3>
-      <p>Served as Vice Head of the Web Development Committee. Designed and co-developed the official student branch website with a full admin dashboard.</p>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-    </td>
-  </tr>
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>💊 Roshetty &amp; PharmaSys</h3>
+<p>A bilingual Arabic/English patient app and a pharmacy staff console. Prescription scans are always confirmed by a person. I designed both in Figma and built the Flutter interfaces.</p>
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/OCR-89CFF0?style=flat-square" alt="OCR" />
+</p>
+<p><a href="https://github.com/nadiahossny/apms-project">View repo →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🤖 Byto Academy</h3>
+<p>An interactive learning platform for kids 8+, with a robot mascot I drew and designed.</p>
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
+<p><a href="https://github.com/nadiahossny/byto-academy">View repo →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🍃 AuraLeaf</h3>
+<p>A quiet study room with ambient sound, Pomodoro, notes and tasks. I rebuilt a cluttered first version into calm slide-out panels and a Focus Mode.</p>
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+<img src="https://img.shields.io/badge/Web%20Audio-89CFF0?style=flat-square" alt="Web Audio" />
+</p>
+<p><a href="https://aura-leaf-inky.vercel.app">Live →</a> · <a href="https://github.com/nadiahossny/AuraLeaf">Repo →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🔒 Notes (Flutter)</h3>
+<p>Privacy-first notes with separate Read and Edit modes, masked locked notes, and Arabic/English RTL.</p>
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
+<p><a href="https://github.com/nadiahossny/NotesApp">View repo →</a></p>
+</td>
+</tr>
 </table>
 
----
+<p align="center">⚡ <b>IEEE PUA Student Branch:</b> Vice Head of the Web Development Committee. Designed and co-developed the branch website and its admin dashboard.</p>
 
-### 💻 Technical Arsenal
+<br/>
+
+<h2 align="center">🛠️ What I work with</h2>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=figma,xd,react,flutter,js,html,css,tailwind&theme=dark&perline=8" alt="Frontend and Design Skills" />
-  </a>
-  <br/>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,postgres,firebase,git,github,vscode&theme=dark&perline=8" alt="Backend and Tools" />
-  </a>
+<img src="https://skillicons.dev/icons?i=figma,xd,react,nextjs,flutter,dart,js,html,css,tailwind&theme=dark&perline=10" alt="Design and frontend" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,firebase,git,github,vscode&theme=dark&perline=10" alt="Backend and tools" />
 </p>
-<br>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=89CFF0&height=100&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=89CFF0&height=90&section=footer" width="100%" alt="" />
 </div>
