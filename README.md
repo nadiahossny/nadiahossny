@@ -26,6 +26,7 @@ Product Designer who builds what I design: Figma to React, Next.js and Flutter. 
 - 🎓 Completed B.Sc. in Computer Science & Artificial Intelligence (Class of 2026).
 - 🔭 Currently building robust, accessible, and user-centric digital experiences.
 - 💡 Passionate about creating educational tools, aesthetic digital products, and seamless design-to-development handoffs.
+- 🎨 Visual work: illustration, branding and case studies on [Behance](https://www.behance.net/nadiahossny).
 
 ---
 
