@@ -29,7 +29,13 @@ I make tools that make life a little easier, and a little more joyful.
 <a href="https://github.com/nadiahossny/my-bloom-gift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-my-bloom-gift-dark.svg"><img src="assets/repo-my-bloom-gift-light.svg" width="388" alt="BloomBook: a personal memory book revealed by a blooming night garden."></picture></a>
 </p>
 
-**Try them live:** [Byto Academy](https://byto-academy.vercel.app) &nbsp;·&nbsp; [AuraLeaf](https://auraleaf.vercel.app) &nbsp;·&nbsp; [BloomBook](https://bloombookgift.vercel.app)
+<sub><b>Try them live</b></sub>
+
+<p>
+<a href="https://byto-academy.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-byto-dark.svg"><img src="assets/live-byto-light.svg" height="34" alt="Try Byto Academy live"></picture></a>
+<a href="https://auraleaf.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-auraleaf-dark.svg"><img src="assets/live-auraleaf-light.svg" height="34" alt="Try AuraLeaf live"></picture></a>
+<a href="https://bloombookgift.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-bloombook-dark.svg"><img src="assets/live-bloombook-light.svg" height="34" alt="Try BloomBook live"></picture></a>
+</p>
 
 <details>
 <summary><b>More projects</b></summary>
