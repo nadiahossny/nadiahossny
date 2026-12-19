@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36581559/README.md)
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Hi, I'm Nadia Hossny. Product designer who builds, from Figma to Flutter and React."></picture>
 
 I make tools that make life a little easier, and a little more joyful.
