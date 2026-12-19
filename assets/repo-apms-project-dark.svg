@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="206" viewBox="0 0 388 206" fill="none" role="img" aria-label="Roshetty &amp; PharmaSys">
+  <rect x="0.75" y="0.75" width="386.5" height="204.5" rx="14" fill="#15233A" stroke="#2C3D59" stroke-width="1.5"/>
+
+  <!-- Icon badge -->
+  <g transform="translate(22, 20)">
+    
+    <rect x="0" y="0" width="44" height="44" rx="12" fill="#183242" stroke="#275068" stroke-width="1.2"/>
+    <rect x="18.5" y="11" width="7" height="22" rx="2.2" fill="#7DD3FC"/>
+    <rect x="11" y="18.5" width="22" height="7" rx="2.2" fill="#7DD3FC"/>
+  </g>
+
+  <!-- Title & repo path -->
+  <text x="78" y="38" fill="#8DBDE6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Roshetty &amp; PharmaSys</text>
+  <text x="78" y="56" fill="#A3AFBF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">nadiahossny/apms-project</text>
+
+  <!-- Top-right badge -->
+  <rect x="282" y="22" width="84" height="22" rx="11" fill="#1E3252" stroke="#2C3D59" stroke-width="1"/>
+  <text x="324.0" y="36.5" text-anchor="middle" fill="#8DBDE6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Case study &#8599;</text>
+
+  <!-- Description -->
+  <text x="22" y="90" fill="#EEF2F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400">A bilingual prescription scanner and pharmacy staff</text>
+  <text x="22" y="109" fill="#EEF2F7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400">console from 2-pharmacy research. Graded 99%.</text>
+
+  <!-- Tags -->
+  <rect x="22.0" y="128" width="70.4" height="24" rx="12" fill="#1E3252" stroke="#2C3D59" stroke-width="1"/>
+  <text x="57.2" y="144" text-anchor="middle" fill="#8DBDE6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">flutter</text>
+  <rect x="100.4" y="128" width="92.0" height="24" rx="12" fill="#1E3252" stroke="#2C3D59" stroke-width="1"/>
+  <text x="146.4" y="144" text-anchor="middle" fill="#8DBDE6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">healthcare</text>
+  <rect x="200.4" y="128" width="63.2" height="24" rx="12" fill="#1E3252" stroke="#2C3D59" stroke-width="1"/>
+  <text x="232.0" y="144" text-anchor="middle" fill="#8DBDE6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">arabic</text>
+
+  <!-- Footer divider -->
+  <line x1="22" y1="166" x2="366" y2="166" stroke="#233450" stroke-width="1"/>
+
+  <!-- Language + link -->
+  <circle cx="27" cy="185" r="4" fill="#00B4AB"/>
+  <text x="37" y="189" fill="#A3AFBF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Dart</text>
+  <text x="366" y="189" text-anchor="end" fill="#A3AFBF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Behance case study</text>
+</svg>
